@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Plan – Info Tech</title>
+
+<!-- Bootstrap + AOS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+<style>
+body {
+    background: linear-gradient(rgba(70,0,120,.87), rgba(120,0,150,.87)),
+    url('https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc?q=80&w=1200')
+    center/cover fixed;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+#particles-js {
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-1;
+}
+
+/* Glass Card */
+.glass-box {
+    background: rgba(255,255,255,0.15);
+    padding: 35px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(255,200,255,0.4);
+    transition: .4s;
+}
+
+.glass-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 40px rgba(255,230,255,0.7);
+}
+
+/* Glow Heading */
+.title-glow {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ffd6ff; }
+    to { text-shadow: 0 0 20px #ffe6ff; }
+}
+
+/* Button */
+.btn-custom {
+    background: rgba(255,255,255,.9);
+    padding: 14px 35px;
+    border-radius: 30px;
+    transition: .4s;
+}
+
+.btn-custom:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #ffc8ff;
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar text-white px-4 py-3 d-flex justify-content-between">
+    <h3>🚀 Info Tech</h3>
+    <a href="indexnew.html" class="btn btn-light">⬅ Back</a>
+</nav>
+
+<!-- PREMIUM CONTENT -->
+<section class="container py-5">
+    <div class="glass-box mt-5 mx-auto" style="max-width:780px;" data-aos="fade-up">
+
+        <h1 class="text-center fw-bold mb-3 title-glow">
+            Premium Plan Features
+        </h1>
+        <p class="text-center fs-5">
+            You selected the <strong style="color:#ffd7ff;">Premium Plan</strong> — best for startups & teams.
+        </p>
+        <hr style="border-color:#fff;">
+
+        <ul class="fs-5 mt-4">
+            <li>✨ Unlimited Projects</li>
+            <li>✨ Advanced Dashboard & Workflow System</li>
+            <li>✨ AI-Powered Analytics</li>
+            <li>✨ Priority 24/7 Support</li>
+            <li>✨ Team Collaboration Tools</li>
+            <li>✨ Automated Reports & Insights</li>
+            <li>✨ Custom Branding & Themes</li>
+            <li>✨ Secure Cloud Backup</li>
+            <li>✨ Early Access to New Features</li>
+        </ul>
+
+        <div class="text-center mt-4">
+            <a href="indexnew.html" class="btn-custom">Back to Home</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<div class="text-center py-4" style="background:rgba(0,0,0,.35)">
+    © 2025 Info Tech — Premium Experience
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+AOS.init({ duration: 900 });
+
+particlesJS("particles-js", {
+    "particles": {
+        "number": { "value": 80 },
+        "color": { "value": "#ffffff" },
+        "size": { "value": 3 },
+        "move": { "speed": 1.2 }
+    }
+});
+</script>
+
+</body>
+</html>
